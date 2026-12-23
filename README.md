@@ -1,7 +1,6 @@
 # Array Intersection (Project 09)
 
-**Live app:** https://arrayintersection-3gr5xnfuvvzfjznsqcctul.streamlit.app
-
+**Live app:** https://array-insertion-team.streamlit.app
 Theory of Algorithms · Dr. Ahmed Sleem · Egyptian Chinese University · 2026/2027
 
 Return each ID that appears in both of two unsorted lists exactly once.

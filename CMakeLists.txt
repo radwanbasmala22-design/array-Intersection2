@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.10)
+project(ArrayIntersection CXX)
+set(CMAKE_CXX_STANDARD 17)
+if(NOT CMAKE_BUILD_TYPE)
+  set(CMAKE_BUILD_TYPE Release)
+endif()
+add_executable(cli main_cli.cpp)
+add_executable(tests main_tests.cpp)
